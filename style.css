@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: bisque;
+    background: #333;
+    align-items: center;
+    /* min-height: 100vh; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+h1 {
+    font-size: 70px;
+    color: #fff;
+}
+
+#count {
+    font-size: 80px;
+    color: #fff;
+}
+
+button {
+    background-color: #ffffff6e;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: green;
+}
+
+button:hover {
+    background-color: #ffffff;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.settings {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
